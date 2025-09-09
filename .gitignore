@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Models (large files)
+models/
+*.pth
+*.safetensors
+*.bin
+
+# Temporary files
+temp/
+*.mp4
+*.png
+*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
